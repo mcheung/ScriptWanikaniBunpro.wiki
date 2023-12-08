@@ -1,5 +1,7 @@
 # Scripts for Wanikani and Bunpro
 
+*work with Bunpro Reviews v2.0 [Bunpro Reviews 2.0](https://community.bunpro.jp/t/reviews-2-0-released/65725/5)
+
 ## ANKO! Bunpro with Anki Style Buttons
 
 Adds 'Anki' buttons to replace the text input box
